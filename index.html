@@ -49,7 +49,7 @@ a{color:inherit}
 </style>
 <header class="nav" id="nav">
   <a class="logo" href="#inicio"><img src="logo.png" alt="AM Fotografia" width="70" height="53"></a>
-  <nav><a href="#sobre">Quem sou</a><a href="#especialidades">Especialidades</a><a href="#portfolio">Portfólio</a><a href="#pacotes">Pacotes</a><a href="#depoimentos">Depoimentos</a><a href="#contato">Contato</a></nav>
+  <nav><a href="#sobre">Quem sou eu</a><a href="#especialidades">Especialidades</a><a href="#portfolio">Portfólio</a><a href="#pacotes">Pacotes</a><a href="#depoimentos">Depoimentos</a><a href="#contato">Contato</a></nav>
 </header>
 
 <style>
@@ -87,8 +87,8 @@ a{color:inherit}
   <div class="wrap two">
     <div class="rv">
       <div class="rule"></div>
-      <h2>Prazer, eu sou o Akis</h2>
-      <p class="lead">A fotografia entrou na minha vida como paixão e virou propósito. Há mais de 15 anos acompanho casais, famílias e celebrações em Goiânia, com discrição e cuidado para que você só precise viver o momento.</p>
+      <h2>Quem sou eu</h2>
+      <p class="lead">Eu sou o <strong style="color:var(--ink);font-weight:400">Akis Mota</strong>, fotógrafo e fundador da AM Fotografia. A fotografia entrou na minha vida como paixão e virou propósito. Há mais de 15 anos acompanho casais, famílias e celebrações em Goiânia, com discrição e cuidado para que você só precise viver o momento.</p>
       <p class="lead">O casamento civil é a minha especialidade: o “sim” no cartório, os olhares, as alianças e a família reunida, registrados de forma leve e natural.</p>
       <a class="more" href="#contato">Fale comigo</a>
     </div>
@@ -159,7 +159,7 @@ a{color:inherit}
   <div class="rv"><div class="rule"></div><h2>Pacotes</h2><p class="lead">Valores fixos, sem surpresa. Reserve sua data pelo WhatsApp.</p></div>
   <div class="plans">
     <article class="plan rv"><img src="civil-12.jpg" alt="Casal se beijando na escada do cartório" loading="lazy"><div class="pb"><span class="tag">Mais procurado</span><h3>Casamento civil</h3><div class="val"><small>R$</small>249,00</div><ul><li>Fotos da cerimônia no cartório</li><li>Ensaio do casal</li><li>Fotos ilimitadas</li><li>Todas as fotos editadas</li></ul><a class="btn" href="https://wa.me/5562981528351?text=Ol%C3%A1!%20Quero%20reservar%20o%20pacote%20de%20casamento%20civil." target="_blank" rel="noopener">Reservar minha data</a></div></article>
-    <article class="plan rv"><img src="infantil.jpg" alt="Avô e mãe beijando o rosto de um menino numa festa de aniversário" loading="lazy"><div class="pb"><span class="tag">Aniversário infantil</span><h3>Festa infantil</h3><div class="val"><small>R$</small>347,00</div><ul><li>Até 2 horas de evento</li><li>Fotos ilimitadas</li></ul><a class="btn" href="https://wa.me/5562981528351?text=Ol%C3%A1!%20Quero%20reservar%20o%20pacote%20de%20festa%20infantil." target="_blank" rel="noopener">Reservar minha data</a></div></article>
+    <article class="plan rv"><img src="infantil.jpg" style="object-position:38% 35%" alt="Avô e mãe beijando o rosto de um menino numa festa de aniversário" loading="lazy"><div class="pb"><span class="tag">Aniversário infantil</span><h3>Festa infantil</h3><div class="val"><small>R$</small>347,00</div><ul><li>Até 2 horas de evento</li><li>Fotos ilimitadas</li><li>Todas as fotos editadas</li></ul><a class="btn" href="https://wa.me/5562981528351?text=Ol%C3%A1!%20Quero%20reservar%20o%20pacote%20de%20festa%20infantil." target="_blank" rel="noopener">Reservar minha data</a></div></article>
   </div>
 </div></section>
 
@@ -238,6 +238,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--gold)}
 const cats=[
  {k:"civil",n:"Casamento civil",c:12,t:"civil-1",d:"Minha especialidade: o “sim” no cartório com leveza, retratos do casal, alianças e a família reunida."},
  {k:"casamento",n:"Casamento religioso",c:6,t:"casamento-5",d:"Cerimônias religiosas e minimalistas, da entrada da noiva à saída dos noivos."},
+ {k:"infantil",n:"Aniversário infantil",c:7,t:"infantil-2",d:"Festas infantis com toda a alegria: a decoração, o parabéns, as brincadeiras e a família reunida."},
  {k:"casal",n:"Ensaio de casal",c:6,t:"casal-1",d:"Ensaios de noivado e pré-wedding em cenários naturais, cheios de cumplicidade."},
  {k:"quinze",n:"15 anos",c:6,t:"quinze-3",d:"Ensaios e festas de 15 anos com a delicadeza que essa data merece."},
  {k:"familia",n:"Ensaio de família",c:6,t:"familia-1",d:"Ensaios de família espontâneos, para guardar a fase que vocês estão vivendo."},
@@ -280,7 +281,13 @@ document.getElementById('lbX').onclick=close;document.getElementById('lbL').oncl
 lb.addEventListener('click',e=>{if(e.target===lb)close()});
 addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==='Escape')close();if(e.key==='ArrowRight')show(li+1);if(e.key==='ArrowLeft')show(li-1)});
 
-const quotes=[["Trabalho de excelência! Pontual e as fotos ficaram lindas!","Adriana E."],["Um ótimo profissional, super atencioso, cuidadoso, além disso as fotos ficaram incríveis.","Nághila M."],["Fotos com detalhes de cada momento do batizado. Ficamos muito satisfeitos.","Lucia M."]];
+const quotes=[
+ ["Foi tudo perfeito, só temos a agradecer o excelente profissional que é. Fez desse momento mágico!","Luciana · Instagram"],
+ ["Obrigado pelo profissionalismo, Akis! Ficou muito incrível o resultado das fotos.","Caio · Instagram"],
+ ["Obrigada por eternizarem esse dia com tanto amor e sensibilidade! Vocês foram incríveis.","Érica · Instagram"],
+ ["Seu trabalho é realmente incrível, cheio de paciência e amor. Obrigada por eternizar esse pedacinho tão especial da nossa história.","Mãe de cliente · WhatsApp"],
+ ["Amei, ficou perfeito! Ótimo fotógrafo, uma ótima pessoa e profissional. Esse dia foi muito especial pra mim.","Ju · Instagram"],
+ ["Trabalho de excelência! Pontual e as fotos ficaram lindas!","Adriana · Google"]];
 document.getElementById('quotes').innerHTML=quotes.map(q=>`<figure class="q rv"><p>“${q[0]}”</p><span>${q[1]} · Google</span></figure>`).join('');
 
 const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
