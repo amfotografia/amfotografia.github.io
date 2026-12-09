@@ -43,9 +43,9 @@ a{color:inherit}
 .nav.solid{background:rgba(22,22,22,.94);border-bottom:1px solid var(--line)}
 .logo{text-decoration:none;font:500 22px "Fira Sans Condensed",sans-serif;letter-spacing:.14em;text-transform:uppercase}
 .logo img{display:block;height:44px;width:auto}
-.nav nav{display:flex;gap:26px;font:400 14px "Fira Sans Condensed",sans-serif;letter-spacing:.12em;text-transform:uppercase}
-.nav nav a{text-decoration:none;color:var(--soft)}.nav nav a:hover{color:var(--gold)}
-@media(max-width:820px){.nav nav{display:none}}
+.nav nav{display:flex;gap:clamp(14px,2vw,26px);font:400 14px "Fira Sans Condensed",sans-serif;letter-spacing:.12em;text-transform:uppercase}
+.nav nav a{text-decoration:none;color:var(--soft);white-space:nowrap}.nav nav a:hover{color:var(--gold)}
+@media(max-width:900px){.nav nav{display:none}}
 </style>
 <header class="nav" id="nav">
   <a class="logo" href="#inicio"><img src="logo.png" alt="AM Fotografia" width="70" height="53"></a>
