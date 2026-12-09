@@ -141,7 +141,7 @@ a{color:inherit}
 </div></section>
 
 <style>
-.vgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:36px}
+.vgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;margin-top:36px}
 .vid{margin:0}
 .vbox{position:relative;aspect-ratio:16/9;background:#000;overflow:hidden;box-shadow:0 24px 50px -24px rgba(0,0,0,.9)}
 .vbox button{all:unset;cursor:pointer;position:absolute;inset:0;display:block}
@@ -151,7 +151,7 @@ a{color:inherit}
 .vbox button:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 .vbox iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .vid figcaption{padding:12px 2px 0;font:400 14px "Fira Sans Condensed",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--soft)}
-@media(max-width:900px){.vgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.vgrid{grid-template-columns:1fr}}
+@media(max-width:1000px){.vgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.vgrid{grid-template-columns:1fr}}
 </style>
 <section class="band" id="videos"><div class="wrap">
   <div class="rv"><div class="rule"></div><h2>Vídeos</h2><p class="lead">Assista a alguns dos trabalhos que publiquei no meu canal do YouTube.</p></div>
@@ -310,7 +310,7 @@ const deps=document.getElementById('deps');
 deps.innerHTML=Array.from({length:6},(_,i)=>`<button class="dep" data-i="${i}" aria-label="Ampliar depoimento ${i+1}"><img src="dep-${i+1}.jpg" alt="Depoimento de cliente ${i+1}" loading="lazy"></button>`).join('');
 deps.addEventListener('click',e=>{const d=e.target.closest('.dep');if(!d)return;lbMode='dep';li=+d.dataset.i;lbImg.src=`dep-${li+1}.jpg`;lbImg.alt='Depoimento de cliente';lb.classList.add('on')});
 
-const vids=[["r1ZRyTw_S64", "Casamento civil · Cartório Silva"], ["j03g8h8sz7w", "Cerimônia de casamento civil · Cartório Silva"], ["4IqBKOXtWAE", "Ensaio do casal · Cartório Bruno Quintiliano"], ["6bYSK7K7ey4", "Casamento religioso · Entrada da noiva"], ["M1g0tHIKZs8", "Casamento religioso · Decoração"], ["pQrzkkULq0M", "Casamento Vitória & Marcos"], ["gNsCST7UlTc", "Casamento Maria Aparecida & Ricardo"], ["6RLmCLHocHM", "15 anos da Emanuelly"], ["0jH_HqnSvT4", "Aniversário do Valentin · Decoração"]];
+const vids=[["r1ZRyTw_S64", "Casamento civil · Cartório Silva"], ["pQrzkkULq0M", "Casamento Vitória & Marcos"], ["gNsCST7UlTc", "Casamento Maria Aparecida & Ricardo"], ["FCC6P3U9rRI", "Casamento Cristiane & William"], ["k8GghbINxkI", "Casamento Luana & Marcos"], ["BVULq_RKWYU", "Vitória & Jadson"], ["6RLmCLHocHM", "15 anos da Emanuelly"], ["sN92N7Anjt8", "15 anos Anna Clara & Anna Júlia"]];
 const vg=document.getElementById('vgrid');
 vg.innerHTML=vids.map(v=>`<figure class="vid rv"><div class="vbox"><button data-id="${v[0]}" aria-label="Assistir: ${v[1]}"><img src="https://i.ytimg.com/vi/${v[0]}/hqdefault.jpg" alt="" loading="lazy"></button></div><figcaption>${v[1]}</figcaption></figure>`).join('');
 vg.addEventListener('click',e=>{const b=e.target.closest('button[data-id]');if(!b)return;const f=document.createElement('iframe');f.src=`https://www.youtube-nocookie.com/embed/${b.dataset.id}?autoplay=1&rel=0`;f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.title=b.getAttribute('aria-label');b.replaceWith(f)});
