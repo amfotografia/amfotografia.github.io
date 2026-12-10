@@ -285,9 +285,9 @@ footer a{text-decoration:none}footer a:hover{color:var(--gold)}
 <script>
 {
 const cats=[
- {k:"civil",n:"Casamento civil",c:24,t:"civil-1",d:"Minha especialidade: o “sim” no cartório com leveza, retratos do casal, alianças e a família reunida. Aqui você vê casamentos no Cartório Antônio do Prado, no Cartório Bruno Quintiliano e outros.",
-  f:[...[1,2,3,4,5,6].map(i=>"civilA-"+i),...[1,2,3,4,5,6].map(i=>"civilB-"+i),...Array.from({length:12},(_,i)=>"civil-"+(i+1))],
-  cap:i=>i<6?"Gabriel & Júlia · Casamento civil no Cartório Antônio do Prado":i<12?"Ana Luiza & Lucas · Casamento civil no Cartório Bruno Quintiliano":""},
+ {k:"civilprado",n:"Civil · Cartório Antônio do Prado",c:6,t:"civilA-1",f:[1,2,3,4,5,6].map(i=>"civilA-"+i),d:"Casamento civil de Gabriel & Júlia no Cartório Antônio do Prado, com o Fusca vermelho, a cerimônia e a família reunida.",cap:()=>"Gabriel & Júlia · Cartório Antônio do Prado"},
+ {k:"civilbruno",n:"Civil · Cartório Bruno Quintiliano",c:6,t:"civilB-1",f:[1,2,3,4,5,6].map(i=>"civilB-"+i),d:"Casamento civil de Ana Luiza & Lucas no Cartório Bruno Quintiliano: retratos do casal, a cerimônia e muito estilo.",cap:()=>"Ana Luiza & Lucas · Cartório Bruno Quintiliano"},
+ {k:"civil",n:"Civil · Cartório Silva",c:10,t:"civil-1",d:"Casamento civil de Letícia & Rowel no Cartório Silva: o “sim” com leveza, as alianças, os retratos do casal e a família reunida.",cap:()=>"Letícia & Rowel · Cartório Silva"},
  {k:"casamento",n:"Casamento religioso",c:6,t:"casamento-5",d:"Cerimônias religiosas e minimalistas, da entrada da noiva à saída dos noivos."},
  {k:"infantil",n:"Aniversário infantil",c:7,t:"infantil-2",d:"Festas infantis com toda a alegria: a decoração, o parabéns, as brincadeiras e a família reunida."},
  {k:"casal",n:"Ensaio de casal",c:6,t:"casal-1",d:"Ensaios de noivado e pré-wedding em cenários naturais, cheios de cumplicidade."},
@@ -299,7 +299,7 @@ const cats=[
 const byK=Object.fromEntries(cats.map(c=>[c.k,c]));
 const src=(c,i)=>(c.f?c.f[i]:c.k+"-"+(i+1))+".jpg",capOf=(c,i)=>c.cap?c.cap(i):"";
 const tabs=document.getElementById('tabs'),track=document.getElementById('track'),desc=document.getElementById('catDesc'),count=document.getElementById('count');
-let cur='civil';
+let cur='civilprado';
 tabs.innerHTML=cats.map(c=>`<button role="tab" data-k="${c.k}">${c.n}</button>`).join('');
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 function tilt(){if(reduce)return;const r=track.getBoundingClientRect(),cx=r.left+r.width/2;
