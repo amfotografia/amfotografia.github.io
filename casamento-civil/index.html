@@ -98,8 +98,8 @@ footer a{color:var(--soft)}
 <section style="padding-bottom:20px">
   <div class="wrap">
     <h2 class="sec-h">Veja um casamento civil</h2>
-    <p class="lead">Vitória & Jadson, no cartório. Toque no alto-falante para ouvir.</p>
-    <div class="vbox"><iframe src="https://www.youtube-nocookie.com/embed/BVULq_RKWYU?autoplay=1&mute=1&playsinline=1&loop=1&playlist=BVULq_RKWYU&rel=0&modestbranding=1" title="Casamento civil de Vitória e Jadson" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
+    <p class="lead">Um trecho do casamento de Vitória & Jadson. Toque no alto-falante para ouvir.</p>
+    <div class="vbox"><iframe data-clip src="https://www.youtube-nocookie.com/embed/BVULq_RKWYU?enablejsapi=1&autoplay=1&mute=1&playsinline=1&start=20&end=50&rel=0&modestbranding=1" title="Casamento civil de Vitória e Jadson" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
   </div>
 </section>
 
@@ -177,5 +177,6 @@ lb.onclick=e=>{if(e.target===lb)lb.classList.remove('on')};
 document.addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==='Escape')lb.classList.remove('on');if(e.key==='ArrowLeft')show(li-1);if(e.key==='ArrowRight')show(li+1)});
 document.querySelectorAll('.js-wa').forEach(a=>a.addEventListener('click',()=>{try{window.fbq&&fbq('track','Contact')}catch(e){}}));
 </script>
+<script>(function(){var S=20,E=50;var t=document.createElement('script');t.src='https://www.youtube.com/iframe_api';document.head.appendChild(t);var prev=window.onYouTubeIframeAPIReady;window.onYouTubeIframeAPIReady=function(){prev&&prev();document.querySelectorAll('iframe[data-clip]').forEach(function(f){var p=new YT.Player(f,{events:{onReady:function(e){e.target.mute();e.target.seekTo(S,true);e.target.playVideo();setInterval(function(){try{if(e.target.getCurrentTime()>=E)e.target.seekTo(S,true)}catch(x){}},500)},onStateChange:function(e){if(e.data===0){e.target.seekTo(S,true);e.target.playVideo()}}}})})}})();</script>
 </body>
 </html>
