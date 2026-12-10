@@ -158,7 +158,7 @@ a{color:inherit}
 
 .evwrap{position:relative;max-width:560px}
 @media(min-width:761px){.evbtn{max-width:560px}.tabs.open{position:absolute;z-index:20;left:0;right:0;background:var(--bg);box-shadow:0 30px 60px -20px #000}}
-@media(max-width:760px){ .print{height:auto;width:calc(100vw - 48px);max-width:none}.print img{width:100%;height:auto;max-height:68vh;object-fit:contain}.track{align-items:center}
+@media(max-width:760px){ .print{height:auto;width:calc(100vw - 48px);max-width:none}.print img{width:100%;height:auto;max-height:68vh;object-fit:contain}.track{align-items:flex-start;overflow-y:hidden;padding:0;transition:height .35s}
  .sarr{width:46px;height:46px;font-size:26px}.sarr.p{left:4px}.sarr.n{right:4px}
 }
 
@@ -307,17 +307,17 @@ footer a{text-decoration:none}footer a:hover{color:var(--gold)}
 <script>
 {
 const cats=[
- {k:"civilprado",n:"Casamento civil · Cartório Antônio do Prado",c:10,t:"civilA-1",f:[1,2,3,4,5,6,7,8,9,10].map(i=>"civilA-"+i),d:"Casamento civil de Gabriel & Júlia no Cartório Antônio do Prado, com o Fusca vermelho, a cerimônia e a família reunida.",cap:()=>"Gabriel & Júlia · Cartório Antônio do Prado"},
- {k:"civilbruno",n:"Casamento civil · Cartório Bruno Quintiliano",c:10,t:"civilB-1",f:[1,2,3,4,5,6,7,8,9,10].map(i=>"civilB-"+i),d:"Casamento civil de Ana Luiza & Lucas no Cartório Bruno Quintiliano: retratos do casal, a cerimônia e muito estilo.",cap:()=>"Ana Luiza & Lucas · Cartório Bruno Quintiliano"},
- {k:"civil",n:"Casamento civil · Cartório Silva",c:10,t:"civil-1",d:"Casamento civil de Letícia & Rowel no Cartório Silva: o “sim” com leveza, as alianças, os retratos do casal e a família reunida.",cap:()=>"Letícia & Rowel · Cartório Silva"},
- {k:"casamento",n:"Casamento religioso",c:10,t:"relig-3",f:[1,2,3,4,5,6,7,8,9,10].map(i=>"relig-"+i),d:"Casamento religioso de Renata & Laudione: a chegada da noiva, a entrada na igreja, a cerimônia e a família reunida.",cap:()=>"Renata & Laudione · Casamento religioso"},
- {k:"minimalista",n:"Casamento minimalista",c:10,t:"mini-7",f:[1,2,3,4,5,6,7,8,9,10].map(i=>"mini-"+i),d:"Casamento minimalista de Mylena & Luíz: uma cerimônia íntima, com a chegada da noiva, o altar e os padrinhos.",cap:()=>"Mylena & Luíz · Casamento minimalista"},
- {k:"infantil",n:"Aniversário infantil",c:10,f:[1,2,3,4,5,6,8,9,10,11].map(i=>"infantil-"+i),t:"infantil-2",d:"Festas infantis com toda a alegria: a decoração, o parabéns, as brincadeiras e a família reunida."},
- {k:"casal",n:"Ensaio de casal",c:10,t:"casal-1",d:"Ensaios de noivado e pré-wedding em cenários naturais, cheios de cumplicidade."},
- {k:"quinze",n:"15 anos",c:10,t:"quinze-3",d:"Ensaios e festas de 15 anos com a delicadeza que essa data merece."},
- {k:"familia",n:"Ensaio de família",c:10,t:"familia-1",d:"Ensaios de família espontâneos, para guardar a fase que vocês estão vivendo."},
- {k:"batizado",n:"Batizado",c:10,t:"batizado-3",d:"Os detalhes e as emoções de um dia de fé para toda a família."},
- {k:"cha",n:"Chá revelação",c:10,t:"cha-4",d:"A expectativa, a revelação e os abraços que vêm depois."}
+ {k:"civilprado",n:"Casamento civil · Cartório Antônio do Prado",c:10,t:"civilA-1",f:["civilA-2","civilA-1","civilA-3","civilA-4","civilA-5","civilA-6","civilA-7","civilA-8","civilA-9","civilA-10"],d:"Casamento civil de Gabriel & Júlia no Cartório Antônio do Prado, com o Fusca vermelho, a cerimônia e a família reunida.",cap:()=>"Gabriel & Júlia · Cartório Antônio do Prado"},
+ {k:"civilbruno",n:"Casamento civil · Cartório Bruno Quintiliano",c:10,t:"civilB-1",f:["civilB-3","civilB-1","civilB-2","civilB-4","civilB-5","civilB-6","civilB-7","civilB-8","civilB-9","civilB-10"],d:"Casamento civil de Ana Luiza & Lucas no Cartório Bruno Quintiliano: retratos do casal, a cerimônia e muito estilo.",cap:()=>"Ana Luiza & Lucas · Cartório Bruno Quintiliano"},
+ {k:"civil",n:"Casamento civil · Cartório Silva",c:10,f:["civil-1","civil-2","civil-3","civil-4","civil-5","civil-6","civil-7","civil-8","civil-9","civil-10"],t:"civil-1",d:"Casamento civil de Letícia & Rowel no Cartório Silva: o “sim” com leveza, as alianças, os retratos do casal e a família reunida.",cap:()=>"Letícia & Rowel · Cartório Silva"},
+ {k:"casamento",n:"Casamento religioso",c:10,t:"relig-3",f:["relig-2","relig-1","relig-3","relig-4","relig-5","relig-6","relig-7","relig-8","relig-9","relig-10"],d:"Casamento religioso de Renata & Laudione: a chegada da noiva, a entrada na igreja, a cerimônia e a família reunida.",cap:()=>"Renata & Laudione · Casamento religioso"},
+ {k:"minimalista",n:"Casamento minimalista",c:10,t:"mini-7",f:["mini-2","mini-1","mini-3","mini-4","mini-5","mini-6","mini-7","mini-8","mini-9","mini-10"],d:"Casamento minimalista de Mylena & Luíz: uma cerimônia íntima, com a chegada da noiva, o altar e os padrinhos.",cap:()=>"Mylena & Luíz · Casamento minimalista"},
+ {k:"infantil",n:"Aniversário infantil",c:10,f:["infantil-1","infantil-2","infantil-3","infantil-4","infantil-5","infantil-6","infantil-8","infantil-9","infantil-10","infantil-11"],t:"infantil-2",d:"Festas infantis com toda a alegria: a decoração, o parabéns, as brincadeiras e a família reunida."},
+ {k:"casal",n:"Ensaio de casal",c:10,f:["casal-2","casal-1","casal-3","casal-4","casal-5","casal-6","casal-7","casal-8","casal-9","casal-10"],t:"casal-1",d:"Ensaios de noivado e pré-wedding em cenários naturais, cheios de cumplicidade."},
+ {k:"quinze",n:"15 anos",c:10,f:["quinze-1","quinze-2","quinze-3","quinze-4","quinze-5","quinze-6","quinze-7","quinze-8","quinze-9","quinze-10"],t:"quinze-3",d:"Ensaios e festas de 15 anos com a delicadeza que essa data merece."},
+ {k:"familia",n:"Ensaio de família",c:10,f:["familia-3","familia-1","familia-2","familia-4","familia-5","familia-6","familia-7","familia-8","familia-9","familia-10"],t:"familia-1",d:"Ensaios de família espontâneos, para guardar a fase que vocês estão vivendo."},
+ {k:"batizado",n:"Batizado",c:10,f:["batizado-1","batizado-2","batizado-3","batizado-4","batizado-5","batizado-6","batizado-7","batizado-8","batizado-9","batizado-10"],t:"batizado-3",d:"Os detalhes e as emoções de um dia de fé para toda a família."},
+ {k:"cha",n:"Chá revelação",c:10,f:["cha-1","cha-2","cha-3","cha-4","cha-5","cha-6","cha-7","cha-8","cha-9","cha-10"],t:"cha-4",d:"A expectativa, a revelação e os abraços que vêm depois."}
 ];
 const byK=Object.fromEntries(cats.map(c=>[c.k,c]));
 const src=(c,i)=>(c.f?c.f[i]:c.k+"-"+(i+1))+".jpg",capOf=(c,i)=>c.cap?c.cap(i):"";
@@ -337,7 +337,7 @@ function render(k){
 const evbtn=document.getElementById('evbtn');evbtn.onclick=e=>{e.stopPropagation();const o=tabs.classList.toggle('open');evbtn.setAttribute('aria-expanded',o)};document.addEventListener('click',e=>{if(tabs.classList.contains('open')&&!e.target.closest('.evwrap')){tabs.classList.remove('open');evbtn.setAttribute('aria-expanded',false)}});
 tabs.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;render(b.dataset.k);if(tabs.classList.contains('open')){tabs.classList.remove('open');evbtn.setAttribute('aria-expanded',false);if(innerWidth<=760)document.getElementById('portfolio').scrollIntoView({behavior:reduce?'auto':'smooth'})}});
 function curIdx(){const ps=[...track.querySelectorAll('.print')],r=track.getBoundingClientRect(),cx=r.left+r.width/2;let bi=0,bd=1e9;ps.forEach((p,i)=>{const b=p.getBoundingClientRect(),d=Math.abs(b.left+b.width/2-cx);if(d<bd){bd=d;bi=i}});return bi}
-function upd(){const n=byK[cur].c,i=track.scrollLeft<5?0:(track.scrollLeft>=track.scrollWidth-track.clientWidth-5?n-1:curIdx());count.textContent=`Foto ${i+1} de ${n}`;document.getElementById('sprev').disabled=track.scrollLeft<5;document.getElementById('snext').disabled=track.scrollWidth>track.clientWidth+5&&track.scrollLeft>=track.scrollWidth-track.clientWidth-5}
+function upd(){const n=byK[cur].c,i=track.scrollLeft<5?0:(track.scrollLeft>=track.scrollWidth-track.clientWidth-5?n-1:curIdx());if(innerWidth<=760){const p=track.querySelectorAll('.print')[i];if(p&&p.offsetHeight>40)track.style.height=p.offsetHeight+'px'}else track.style.height='';count.textContent=`Foto ${i+1} de ${n}`;document.getElementById('sprev').disabled=track.scrollLeft<5;document.getElementById('snext').disabled=track.scrollWidth>track.clientWidth+5&&track.scrollLeft>=track.scrollWidth-track.clientWidth-5}
 const step=d=>{const ps=track.querySelectorAll('.print');if(!ps.length)return;const i=Math.max(0,Math.min(ps.length-1,curIdx()+d)),p=ps[i];track.scrollTo({left:p.offsetLeft-track.offsetLeft-(track.clientWidth-p.offsetWidth)/2,behavior:reduce?'auto':'smooth'})};
 document.getElementById('prev').onclick=()=>step(-1);document.getElementById('next').onclick=()=>step(1);document.getElementById('sprev').onclick=()=>step(-1);document.getElementById('snext').onclick=()=>step(1);
 track.addEventListener('keydown',e=>{if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});
