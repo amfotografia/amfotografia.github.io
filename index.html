@@ -172,7 +172,7 @@ a{color:inherit}
 </div></section>
 
 <style>
-.plans{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;margin-top:40px}
+.plans{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:22px;margin-top:40px}
 .plan{background:var(--card);display:flex;flex-direction:column;box-shadow:0 30px 60px -28px rgba(0,0,0,.9);border-top:2px solid var(--gold)}
 .plan>img{width:100%;aspect-ratio:2/1;object-fit:cover;object-position:center;display:block}
 .plan .pb{padding:28px;display:flex;flex-direction:column;gap:14px;flex:1}
@@ -184,13 +184,14 @@ a{color:inherit}
 .plan li{padding:7px 0 7px 26px;border-bottom:1px solid var(--line);position:relative}
 .plan li::before{content:"";position:absolute;left:4px;top:15px;width:8px;height:8px;border:1px solid var(--gold);transform:rotate(45deg)}
 .plan .btn{margin-top:auto;justify-content:center}
-@media(max-width:1100px){.plans{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:640px){.plans{grid-template-columns:1fr}}
+@media(max-width:1150px){.plans{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:860px){.plans{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:640px){.plans{grid-template-columns:1fr}}
 </style>
 <section class="band" id="pacotes"><div class="wrap">
   <div class="rv"><div class="rule"></div><h2>Pacotes</h2><p class="lead">Valores fixos, sem surpresa. Reserve sua data pelo WhatsApp.</p></div>
   <div class="plans">
     <article class="plan rv"><img src="civil-12.jpg" alt="Casal se beijando na escada do cartório" loading="lazy"><div class="pb"><span class="tag">Mais procurado</span><h3>Casamento civil</h3><div class="val"><small>R$</small>249,00</div><ul><li>Fotos da cerimônia no cartório</li><li>Ensaio do casal</li><li>Fotos ilimitadas</li><li>Todas as fotos editadas</li></ul><a class="btn" href="https://wa.me/5562981528351?text=Ol%C3%A1!%20Quero%20reservar%20o%20pacote%20de%20casamento%20civil." target="_blank" rel="noopener">Reservar minha data</a></div></article>
-    <article class="plan rv"><img src="casamento-5.jpg" alt="Noivos no altar durante a cerimônia religiosa" loading="lazy"><div class="pb"><span class="tag">Cobertura completa</span><h3>Casamento religioso</h3><div class="val"><small>R$</small>1.597,00</div><ul><li>Making of da noiva</li><li>Cerimônia</li><li>Pós-cerimônia (festa)</li><li>Fotos ilimitadas</li><li>Até 6 horas de cobertura</li></ul><a class="btn" href="https://wa.me/5562981528351?text=Ol%C3%A1!%20Quero%20reservar%20o%20pacote%20de%20casamento%20religioso." target="_blank" rel="noopener">Reservar minha data</a></div></article>
+    <article class="plan rv"><img src="relig-3.jpg" style="object-position:center 30%" alt="Noivos caminhando juntos na igreja" loading="lazy"><div class="pb"><span class="tag">Cobertura completa</span><h3>Casamento religioso</h3><div class="val"><small>R$</small>1.597,00</div><ul><li>Making of da noiva</li><li>Cerimônia</li><li>Pós-cerimônia (festa)</li><li>Fotos ilimitadas</li><li>Até 6 horas de cobertura</li></ul><a class="btn" href="https://wa.me/5562981528351?text=Ol%C3%A1!%20Quero%20reservar%20o%20pacote%20de%20casamento%20religioso." target="_blank" rel="noopener">Reservar minha data</a></div></article>
+    <article class="plan rv"><img src="mini-7.jpg" style="object-position:center 35%" alt="Noivos se beijando no altar em casamento minimalista" loading="lazy"><div class="pb"><span class="tag">Íntimo e elegante</span><h3>Casamento minimalista</h3><div class="val"><small>R$</small>297,00</div><ul><li>De 1 hora a 1 hora e meia de cobertura</li><li>Fotos ilimitadas</li><li>Todas as fotos editadas</li></ul><a class="btn" href="https://wa.me/5562981528351?text=Ol%C3%A1!%20Quero%20reservar%20o%20pacote%20de%20casamento%20minimalista." target="_blank" rel="noopener">Reservar minha data</a></div></article>
     <article class="plan rv"><img src="infantil.jpg?v=2" alt="Avô e mãe beijando o rosto de um menino numa festa de aniversário" loading="lazy"><div class="pb"><span class="tag">Aniversário infantil</span><h3>Festa infantil</h3><div class="val"><small>R$</small>347,00</div><ul><li>Até 2 horas de evento</li><li>Fotos ilimitadas</li><li>Todas as fotos editadas</li></ul><a class="btn" href="https://wa.me/5562981528351?text=Ol%C3%A1!%20Quero%20reservar%20o%20pacote%20de%20festa%20infantil." target="_blank" rel="noopener">Reservar minha data</a></div></article>
     <article class="plan rv"><img src="batizado-5.jpg" style="object-position:center 40%" alt="Batismo de um bebê na pia batismal" loading="lazy"><div class="pb"><span class="tag">Batizado</span><h3>Batizado</h3><div class="val"><small>R$</small>349,00</div><ul><li>Até 2 horas de fotos</li><li>Fotos ilimitadas</li><li>Cerimônia e fotos com a família</li></ul><a class="btn" href="https://wa.me/5562981528351?text=Ol%C3%A1!%20Quero%20reservar%20o%20pacote%20de%20batizado." target="_blank" rel="noopener">Reservar minha data</a></div></article>
   </div>
@@ -289,7 +290,8 @@ const cats=[
  {k:"civilprado",n:"Casamento civil · Cartório Antônio do Prado",c:10,t:"civilA-1",f:[1,2,3,4,5,6,7,8,9,10].map(i=>"civilA-"+i),d:"Casamento civil de Gabriel & Júlia no Cartório Antônio do Prado, com o Fusca vermelho, a cerimônia e a família reunida.",cap:()=>"Gabriel & Júlia · Cartório Antônio do Prado"},
  {k:"civilbruno",n:"Casamento civil · Cartório Bruno Quintiliano",c:10,t:"civilB-1",f:[1,2,3,4,5,6,7,8,9,10].map(i=>"civilB-"+i),d:"Casamento civil de Ana Luiza & Lucas no Cartório Bruno Quintiliano: retratos do casal, a cerimônia e muito estilo.",cap:()=>"Ana Luiza & Lucas · Cartório Bruno Quintiliano"},
  {k:"civil",n:"Casamento civil · Cartório Silva",c:10,t:"civil-1",d:"Casamento civil de Letícia & Rowel no Cartório Silva: o “sim” com leveza, as alianças, os retratos do casal e a família reunida.",cap:()=>"Letícia & Rowel · Cartório Silva"},
- {k:"casamento",n:"Casamento religioso",c:10,t:"casamento-5",f:[5,6,7,8,9,10,11,12,13,14].map(i=>"casamento-"+i),d:"Cerimônias religiosas e minimalistas, da entrada da noiva à saída dos noivos."},
+ {k:"casamento",n:"Casamento religioso",c:10,t:"relig-3",f:[1,2,3,4,5,6,7,8,9,10].map(i=>"relig-"+i),d:"Casamento religioso de Renata & Laudione: a chegada da noiva, a entrada na igreja, a cerimônia e a família reunida.",cap:()=>"Renata & Laudione · Casamento religioso"},
+ {k:"minimalista",n:"Casamento minimalista",c:10,t:"mini-7",f:[1,2,3,4,5,6,7,8,9,10].map(i=>"mini-"+i),d:"Casamento minimalista de Mylena & Luíz: uma cerimônia íntima, com a chegada da noiva, o altar e os padrinhos.",cap:()=>"Mylena & Luíz · Casamento minimalista"},
  {k:"infantil",n:"Aniversário infantil",c:10,f:[1,2,3,4,5,6,8,9,10,11].map(i=>"infantil-"+i),t:"infantil-2",d:"Festas infantis com toda a alegria: a decoração, o parabéns, as brincadeiras e a família reunida."},
  {k:"casal",n:"Ensaio de casal",c:10,t:"casal-1",d:"Ensaios de noivado e pré-wedding em cenários naturais, cheios de cumplicidade."},
  {k:"quinze",n:"15 anos",c:10,t:"quinze-3",d:"Ensaios e festas de 15 anos com a delicadeza que essa data merece."},
