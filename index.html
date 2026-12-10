@@ -36,6 +36,22 @@ a{color:inherit}
 :focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 .rv{opacity:0;transform:translateY(26px);transition:opacity .9s,transform .9s}.rv.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+.nets{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:30px}
+.net{display:flex;flex-direction:column;gap:16px;padding:24px;background:var(--card);border:1px solid #333;text-decoration:none;color:var(--ink);transition:transform .3s,border-color .3s}
+.net:hover{transform:translateY(-4px);border-color:var(--gold)}
+.nico{width:58px;height:58px;border-radius:16px;display:grid;place-items:center;color:#fff}
+.nico svg{width:32px;height:32px}
+.ig .nico{background:radial-gradient(circle at 30% 107%,#fdf497 0%,#fd5949 45%,#d6249f 60%,#285AEB 90%)}
+.yt .nico{background:#ff0000}
+.ninfo b{display:block;font:500 22px "Fira Sans Condensed",sans-serif;letter-spacing:.04em}
+.ninfo span{display:block;color:var(--gold);font-size:15px}
+.ninfo small{display:block;color:var(--soft);font-size:14px;margin-top:2px}
+.ngrid{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.ngrid img{width:100%;aspect-ratio:1;object-fit:cover;display:block}
+.ngrid.yt3{grid-template-columns:repeat(2,1fr)}.ngrid.yt3 img{aspect-ratio:16/9}
+.nbtn{align-self:flex-start;padding:12px 20px;font:500 14px "Fira Sans Condensed",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#fff}
+.ig .nbtn{background:linear-gradient(90deg,#d6249f,#fd5949)}.yt .nbtn{background:#ff0000}
+@media(max-width:700px){.nets{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -51,7 +67,7 @@ a{color:inherit}
 </style>
 <header class="nav" id="nav">
   <a class="logo" href="#inicio"><img src="logo.png" alt="AM Fotografia" width="70" height="53"></a>
-  <nav><a href="#sobre">Quem sou eu</a><a href="#especialidades">Especialidades</a><a href="#portfolio">Portfólio</a><a href="#videos">Vídeos</a><a href="#pacotes">Pacotes</a><a href="#depoimentos">Depoimentos</a><a href="#contato">Contato</a></nav>
+  <nav><a href="#sobre">Quem sou eu</a><a href="#especialidades">Especialidades</a><a href="#portfolio">Portfólio</a><a href="#videos">Vídeos</a><a href="#pacotes">Pacotes</a><a href="#depoimentos">Depoimentos</a><a href="#redes">Redes</a><a href="#contato">Contato</a></nav>
 </header>
 
 <style>
@@ -278,6 +294,27 @@ footer a{text-decoration:none}footer a:hover{color:var(--gold)}
 .fab{position:fixed;right:18px;bottom:18px;z-index:30;width:60px;height:60px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 12px 30px rgba(0,0,0,.5);transition:transform .25s}
 .fab:hover{transform:scale(1.08)}
 </style>
+<section class="band" id="redes">
+  <div class="wrap">
+    <div class="rv"><div class="rule"></div><h2>Minhas redes</h2></div>
+    <p class="lead">Acompanhe os casamentos e as festas da semana. Siga e veja os bastidores.</p>
+    <div class="nets">
+      <a class="net ig rv" href="https://www.instagram.com/amfotografiaof/" target="_blank" rel="noopener">
+        <div class="nico"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 4.7a5.1 5.1 0 1 0 0 10.2 5.1 5.1 0 0 0 0-10.2zm0 8.4a3.3 3.3 0 1 1 0-6.6 3.3 3.3 0 0 1 0 6.6zm5.3-9.8a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg></div>
+        <div class="ninfo"><b>Instagram</b><span>@amfotografiaof</span><small>15,7 mil seguidores · fotos, stories e bastidores</small></div>
+        <div class="ngrid"><img src="civilA-2.jpg" alt="" loading="lazy"><img src="infantil-3.jpg" alt="" loading="lazy"><img src="relig-3.jpg" alt="" loading="lazy"></div>
+        <span class="nbtn">Seguir no Instagram</span>
+      </a>
+      <a class="net yt rv" href="https://www.youtube.com/@AmFotografiaGo?sub_confirmation=1" target="_blank" rel="noopener">
+        <div class="nico"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.2 3.6-6.2 3.6z"/></svg></div>
+        <div class="ninfo"><b>YouTube</b><span>@AmFotografiaGo</span><small>Vídeos completos de casamentos e eventos</small></div>
+        <div class="ngrid yt3"><img src="https://i.ytimg.com/vi/BVULq_RKWYU/mqdefault.jpg" alt="" loading="lazy"><img src="https://i.ytimg.com/vi/r1ZRyTw_S64/mqdefault.jpg" alt="" loading="lazy"></div>
+        <span class="nbtn">Inscrever-se no canal</span>
+      </a>
+    </div>
+  </div>
+</section>
+
 <section class="band contact" id="contato">
   <div class="bgph"><img src="civil-5.jpg" alt=""></div>
   <div class="wrap rv">
