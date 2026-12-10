@@ -135,7 +135,7 @@ a{color:inherit}
 .stage{perspective:1400px}
 .track{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding:10px 4px 30px;scrollbar-width:thin;scrollbar-color:var(--gold) transparent}
 .print{flex:none;scroll-snap-align:center;height:clamp(320px,60vh,580px);overflow:hidden;background:var(--card);box-shadow:0 30px 60px -20px rgba(0,0,0,.85);transform-style:preserve-3d;transition:transform .5s cubic-bezier(.2,.7,.2,1);cursor:zoom-in;border:0;padding:0}
-.print img{display:block;height:100%;width:auto;max-width:none}
+.print img{display:block;height:100%;width:auto;max-width:none}.print{position:relative}.pcap{position:absolute;left:0;right:0;bottom:0;padding:28px 16px 12px;background:linear-gradient(transparent,rgba(0,0,0,.8));color:#fff;font-size:13px;letter-spacing:.04em;text-align:left;pointer-events:none}.lbf{margin:0;display:flex;flex-direction:column;align-items:center;gap:12px;max-width:100%}#lbCap{color:var(--gold);font-size:15px;letter-spacing:.05em;text-align:center}#lbCap:empty{display:none}
 .ctl{display:flex;gap:10px;justify-content:space-between;align-items:center}
 .ctl span{color:var(--soft);font-size:14px}
 .ctl div{display:flex;gap:10px}
@@ -191,7 +191,7 @@ a{color:inherit}
     <article class="plan rv"><img src="civil-12.jpg" alt="Casal se beijando na escada do cartório" loading="lazy"><div class="pb"><span class="tag">Mais procurado</span><h3>Casamento civil</h3><div class="val"><small>R$</small>249,00</div><ul><li>Fotos da cerimônia no cartório</li><li>Ensaio do casal</li><li>Fotos ilimitadas</li><li>Todas as fotos editadas</li></ul><a class="btn" href="https://wa.me/5562981528351?text=Ol%C3%A1!%20Quero%20reservar%20o%20pacote%20de%20casamento%20civil." target="_blank" rel="noopener">Reservar minha data</a></div></article>
     <article class="plan rv"><img src="casamento-5.jpg" alt="Noivos no altar durante a cerimônia religiosa" loading="lazy"><div class="pb"><span class="tag">Cobertura completa</span><h3>Casamento religioso</h3><div class="val"><small>R$</small>1.597,00</div><ul><li>Making of da noiva</li><li>Cerimônia</li><li>Pós-cerimônia (festa)</li><li>Fotos ilimitadas</li><li>Até 6 horas de cobertura</li></ul><a class="btn" href="https://wa.me/5562981528351?text=Ol%C3%A1!%20Quero%20reservar%20o%20pacote%20de%20casamento%20religioso." target="_blank" rel="noopener">Reservar minha data</a></div></article>
     <article class="plan rv"><img src="infantil.jpg?v=2" alt="Avô e mãe beijando o rosto de um menino numa festa de aniversário" loading="lazy"><div class="pb"><span class="tag">Aniversário infantil</span><h3>Festa infantil</h3><div class="val"><small>R$</small>347,00</div><ul><li>Até 2 horas de evento</li><li>Fotos ilimitadas</li><li>Todas as fotos editadas</li></ul><a class="btn" href="https://wa.me/5562981528351?text=Ol%C3%A1!%20Quero%20reservar%20o%20pacote%20de%20festa%20infantil." target="_blank" rel="noopener">Reservar minha data</a></div></article>
-    <article class="plan rv"><img src="batizado-5.jpg" style="object-position:center 40%" alt="Batismo de um bebê na pia batismal" loading="lazy"><div class="pb"><span class="tag">Batizado</span><h3>Batizado</h3><div class="val"><small>R$</small>349,00</div><ul><li>Até 2 horas de fotos</li><li>Cerimônia e fotos com a família</li></ul><a class="btn" href="https://wa.me/5562981528351?text=Ol%C3%A1!%20Quero%20reservar%20o%20pacote%20de%20batizado." target="_blank" rel="noopener">Reservar minha data</a></div></article>
+    <article class="plan rv"><img src="batizado-5.jpg" style="object-position:center 40%" alt="Batismo de um bebê na pia batismal" loading="lazy"><div class="pb"><span class="tag">Batizado</span><h3>Batizado</h3><div class="val"><small>R$</small>349,00</div><ul><li>Até 2 horas de fotos</li><li>Fotos ilimitadas</li><li>Cerimônia e fotos com a família</li></ul><a class="btn" href="https://wa.me/5562981528351?text=Ol%C3%A1!%20Quero%20reservar%20o%20pacote%20de%20batizado." target="_blank" rel="noopener">Reservar minha data</a></div></article>
   </div>
 </div></section>
 
@@ -276,16 +276,18 @@ footer a{text-decoration:none}footer a:hover{color:var(--gold)}
 <style>
 .lb{position:fixed;inset:0;z-index:50;background:rgba(10,10,10,.96);display:none;align-items:center;justify-content:center;padding:20px}
 .lb.on{display:flex}
-.lb img{max-width:100%;max-height:88vh;box-shadow:0 30px 80px rgba(0,0,0,.7)}
+.lb img{max-width:100%;max-height:82vh;box-shadow:0 30px 80px rgba(0,0,0,.7)}
 .lb button{position:absolute;width:52px;height:52px;border:1px solid var(--line);background:var(--bg2);color:var(--ink);font-size:22px;cursor:pointer}
 .lb .x{top:18px;right:18px}.lb .l{left:18px;top:50%}.lb .r{right:18px;top:50%}
 </style>
-<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Foto ampliada"><img id="lbImg" alt=""><button class="x" id="lbX" aria-label="Fechar">✕</button><button class="l" id="lbL" aria-label="Anterior">←</button><button class="r" id="lbR" aria-label="Próxima">→</button></div>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Foto ampliada"><figure class="lbf"><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure><button class="x" id="lbX" aria-label="Fechar">✕</button><button class="l" id="lbL" aria-label="Anterior">←</button><button class="r" id="lbR" aria-label="Próxima">→</button></div>
 
 <script>
 {
 const cats=[
- {k:"civil",n:"Casamento civil",c:12,t:"civil-1",d:"Minha especialidade: o “sim” no cartório com leveza, retratos do casal, alianças e a família reunida."},
+ {k:"civil",n:"Casamento civil",c:24,t:"civil-1",d:"Minha especialidade: o “sim” no cartório com leveza, retratos do casal, alianças e a família reunida. Aqui você vê casamentos no Cartório Antônio do Prado, no Cartório Bruno Quintiliano e outros.",
+  f:[...[1,2,3,4,5,6].map(i=>"civilA-"+i),...[1,2,3,4,5,6].map(i=>"civilB-"+i),...Array.from({length:12},(_,i)=>"civil-"+(i+1))],
+  cap:i=>i<6?"Gabriel & Júlia · Casamento civil no Cartório Antônio do Prado":i<12?"Ana Luiza & Lucas · Casamento civil no Cartório Bruno Quintiliano":""},
  {k:"casamento",n:"Casamento religioso",c:6,t:"casamento-5",d:"Cerimônias religiosas e minimalistas, da entrada da noiva à saída dos noivos."},
  {k:"infantil",n:"Aniversário infantil",c:7,t:"infantil-2",d:"Festas infantis com toda a alegria: a decoração, o parabéns, as brincadeiras e a família reunida."},
  {k:"casal",n:"Ensaio de casal",c:6,t:"casal-1",d:"Ensaios de noivado e pré-wedding em cenários naturais, cheios de cumplicidade."},
@@ -295,6 +297,7 @@ const cats=[
  {k:"cha",n:"Chá revelação",c:6,t:"cha-4",d:"A expectativa, a revelação e os abraços que vêm depois."}
 ];
 const byK=Object.fromEntries(cats.map(c=>[c.k,c]));
+const src=(c,i)=>(c.f?c.f[i]:c.k+"-"+(i+1))+".jpg",capOf=(c,i)=>c.cap?c.cap(i):"";
 const tabs=document.getElementById('tabs'),track=document.getElementById('track'),desc=document.getElementById('catDesc'),count=document.getElementById('count');
 let cur='civil';
 tabs.innerHTML=cats.map(c=>`<button role="tab" data-k="${c.k}">${c.n}</button>`).join('');
@@ -305,7 +308,7 @@ function tilt(){if(reduce)return;const r=track.getBoundingClientRect(),cx=r.left
 function render(k){
   cur=k;const c=byK[k];desc.textContent=c.d;count.textContent=c.c+' fotos';
   tabs.querySelectorAll('button').forEach(b=>b.setAttribute('aria-selected',b.dataset.k===k));
-  track.innerHTML=Array.from({length:c.c},(_,i)=>`<button class="print" data-i="${i}" aria-label="Ampliar foto ${i+1}"><img src="${k}-${i+1}.jpg" alt="${c.n}, foto ${i+1}" loading="lazy" onload="this.parentNode&&window.dispatchEvent(new Event('resize'))"></button>`).join('');
+  track.innerHTML=Array.from({length:c.c},(_,i)=>`<button class="print" data-i="${i}" aria-label="Ampliar foto ${i+1}">${capOf(c,i)?`<span class="pcap">${capOf(c,i)}</span>`:""}<img src="${src(c,i)}" alt="${capOf(c,i)||c.n+", foto "+(i+1)}" loading="lazy" onload="this.parentNode&&window.dispatchEvent(new Event('resize'))"></button>`).join('');
   track.scrollLeft=0;tilt();
 }
 tabs.addEventListener('click',e=>{const b=e.target.closest('button');if(b)render(b.dataset.k)});
@@ -322,8 +325,8 @@ if(!reduce&&matchMedia('(hover:hover)').matches){spec.querySelectorAll('.tile').
   t.addEventListener('mousemove',e=>{const r=ph.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;ph.style.transform=`rotateY(${x*12}deg) rotateX(${-y*12}deg)`});
   t.addEventListener('mouseleave',()=>ph.style.transform='')})}
 
-const lb=document.getElementById('lb'),lbImg=document.getElementById('lbImg');let li=0;
-const DEPN=17;let lbMode='port';const show=i=>{if(lbMode==='dep'){li=(i+DEPN)%DEPN;lbImg.src=`dep-${li+1}.jpg`;return}const n=byK[cur].c;li=(i+n)%n;lbImg.src=`${cur}-${li+1}.jpg`;lbImg.alt=`${byK[cur].n}, foto ${li+1}`};
+const lb=document.getElementById('lb'),lbImg=document.getElementById('lbImg'),lbCap=document.getElementById('lbCap');let li=0;
+const DEPN=17;let lbMode='port';const show=i=>{if(lbMode==='dep'){li=(i+DEPN)%DEPN;lbImg.src=`dep-${li+1}.jpg`;return}const c=byK[cur],n=c.c;li=(i+n)%n;lbImg.src=src(c,li);lbImg.alt=capOf(c,li)||`${c.n}, foto ${li+1}`;lbCap.textContent=capOf(c,li)};
 track.addEventListener('click',e=>{const p=e.target.closest('.print');if(!p)return;lbMode='port';show(+p.dataset.i);lb.classList.add('on');document.getElementById('lbX').focus()});
 const close=()=>lb.classList.remove('on');
 document.getElementById('lbX').onclick=close;document.getElementById('lbL').onclick=()=>show(li-1);document.getElementById('lbR').onclick=()=>show(li+1);
@@ -332,7 +335,7 @@ addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==
 
 const deps=document.getElementById('deps');
 deps.innerHTML=Array.from({length:DEPN},(_,i)=>`<button class="dep" data-i="${i}" aria-label="Ampliar depoimento ${i+1}"><img src="dep-${i+1}.jpg" alt="Depoimento de cliente ${i+1}" loading="lazy"></button>`).join('');
-deps.addEventListener('click',e=>{const d=e.target.closest('.dep');if(!d)return;lbMode='dep';li=+d.dataset.i;lbImg.src=`dep-${li+1}.jpg`;lbImg.alt='Depoimento de cliente';lb.classList.add('on')});
+deps.addEventListener('click',e=>{const d=e.target.closest('.dep');if(!d)return;lbMode='dep';lbCap.textContent='';li=+d.dataset.i;lbImg.src=`dep-${li+1}.jpg`;lbImg.alt='Depoimento de cliente';lb.classList.add('on')});
 
 {const step=()=>{const c=deps.querySelector('.dep');return c?c.offsetWidth+20:300};
 const go=d=>{const max=deps.scrollWidth-deps.clientWidth;if(d>0&&deps.scrollLeft>=max-5)deps.scrollLeft=0;else if(d<0&&deps.scrollLeft<=5)deps.scrollLeft=max;else deps.scrollBy({left:d*step(),behavior:'smooth'})};
