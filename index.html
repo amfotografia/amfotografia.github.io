@@ -133,7 +133,7 @@ a{color:inherit}
 .tabs button{min-height:44px;padding:0 18px;border:1px solid var(--line);background:transparent;color:var(--soft);font:400 14px "Fira Sans Condensed",sans-serif;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;transition:all .25s}
 .tabs button:hover{color:var(--ink);border-color:var(--soft)}
 .tabs button[aria-selected=true]{background:var(--gold);border-color:var(--gold);color:#161616}
-.cat-desc{color:var(--soft);margin:0 0 24px;min-height:1.7em}
+.cat-desc{display:none}.evwrap{margin-bottom:22px}
 .stage{perspective:1400px}
 .track{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding:10px 4px 30px;scrollbar-width:thin;scrollbar-color:var(--gold) transparent}
 .print{flex:none;scroll-snap-align:center;height:clamp(320px,60vh,580px);overflow:hidden;background:var(--card);box-shadow:0 30px 60px -20px rgba(0,0,0,.85);transform-style:preserve-3d;transition:transform .5s cubic-bezier(.2,.7,.2,1);cursor:zoom-in;border:0;padding:0}
@@ -158,10 +158,10 @@ a{color:inherit}
 
 .evwrap{position:relative;max-width:560px}
 @media(min-width:761px){.evbtn{max-width:560px}.tabs.open{position:absolute;z-index:20;left:0;right:0;background:var(--bg);box-shadow:0 30px 60px -20px #000}}
-@media(max-width:760px){ .print{height:62vh}
+@media(max-width:760px){ .print{height:auto;width:calc(100vw - 48px);max-width:none}.print img{width:100%;height:auto;max-height:68vh;object-fit:contain}.track{align-items:center}
  .sarr{width:46px;height:46px;font-size:26px}.sarr.p{left:4px}.sarr.n{right:4px}
 }
-@media(max-width:600px){.print{height:60vh}}
+
 </style>
 <section class="band port" id="portfolio"><div class="wrap">
   <div class="rv"><div class="rule"></div><h2>Portfólio</h2></div>
@@ -338,7 +338,7 @@ const evbtn=document.getElementById('evbtn');evbtn.onclick=e=>{e.stopPropagation
 tabs.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;render(b.dataset.k);if(tabs.classList.contains('open')){tabs.classList.remove('open');evbtn.setAttribute('aria-expanded',false);if(innerWidth<=760)document.getElementById('portfolio').scrollIntoView({behavior:reduce?'auto':'smooth'})}});
 function curIdx(){const ps=[...track.querySelectorAll('.print')],r=track.getBoundingClientRect(),cx=r.left+r.width/2;let bi=0,bd=1e9;ps.forEach((p,i)=>{const b=p.getBoundingClientRect(),d=Math.abs(b.left+b.width/2-cx);if(d<bd){bd=d;bi=i}});return bi}
 function upd(){const n=byK[cur].c,i=track.scrollLeft<5?0:(track.scrollLeft>=track.scrollWidth-track.clientWidth-5?n-1:curIdx());count.textContent=`Foto ${i+1} de ${n}`;document.getElementById('sprev').disabled=track.scrollLeft<5;document.getElementById('snext').disabled=track.scrollWidth>track.clientWidth+5&&track.scrollLeft>=track.scrollWidth-track.clientWidth-5}
-const step=d=>{const p=track.querySelector('.print');track.scrollBy({left:d*((p?p.offsetWidth:400)+22),behavior:'smooth'})};
+const step=d=>{const ps=track.querySelectorAll('.print');if(!ps.length)return;const i=Math.max(0,Math.min(ps.length-1,curIdx()+d)),p=ps[i];track.scrollTo({left:p.offsetLeft-track.offsetLeft-(track.clientWidth-p.offsetWidth)/2,behavior:reduce?'auto':'smooth'})};
 document.getElementById('prev').onclick=()=>step(-1);document.getElementById('next').onclick=()=>step(1);document.getElementById('sprev').onclick=()=>step(-1);document.getElementById('snext').onclick=()=>step(1);
 track.addEventListener('keydown',e=>{if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});
 track.addEventListener('scroll',()=>requestAnimationFrame(()=>{tilt();upd()}),{passive:true});addEventListener('resize',()=>{tilt();upd()});
