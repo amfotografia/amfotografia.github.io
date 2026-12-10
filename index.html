@@ -374,7 +374,7 @@ const vids=[["BVULq_RKWYU", "Casamento civil · Vitória & Jadson"], ["r1ZRyTw_S
 const vg=document.getElementById('vgrid');
 vg.innerHTML=vids.map(v=>`<figure class="vid rv"><div class="vbox"><button data-id="${v[0]}" aria-label="Assistir: ${v[1]}"><img src="https://i.ytimg.com/vi/${v[0]}/hqdefault.jpg" alt="" loading="lazy"></button></div><figcaption>${v[1]}</figcaption></figure>`).join('');
 vg.addEventListener('click',e=>{const b=e.target.closest('button[data-id]');if(!b)return;const f=document.createElement('iframe');f.src=`https://www.youtube-nocookie.com/embed/${b.dataset.id}?autoplay=1&rel=0`;f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.title=b.getAttribute('aria-label');b.replaceWith(f)});
-{const hb=document.querySelector('.hvid button[data-id]');if(hb){const id=hb.dataset.id,f=document.createElement('iframe');f.src=`https://www.youtube-nocookie.com/embed/${id}?autoplay=1&mute=1&playsinline=1&loop=1&playlist=${id}&rel=0&modestbranding=1`;f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.title='Casamento civil de Vitória e Jadson';hb.replaceWith(f)}}
+{const hb=document.querySelector('.hvid button[data-id]');if(hb){const id=hb.dataset.id,f=document.createElement('iframe');f.src=`https://www.youtube-nocookie.com/embed/${id}?enablejsapi=1&autoplay=1&mute=1&playsinline=1&start=20&end=50&rel=0&modestbranding=1`;f.setAttribute('data-clip','');f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.title='Casamento civil de Vitória e Jadson';hb.replaceWith(f)}}
 const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
 document.querySelectorAll('.rv').forEach(el=>io.observe(el));
 const nav=document.getElementById('nav'),hero=document.getElementById('heroImg');
@@ -382,5 +382,6 @@ const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);if(!reduc
 addEventListener('scroll',onScroll,{passive:true});onScroll();
 }
 </script>
+<script>(function(){var S=20,E=50;var t=document.createElement('script');t.src='https://www.youtube.com/iframe_api';document.head.appendChild(t);var prev=window.onYouTubeIframeAPIReady;window.onYouTubeIframeAPIReady=function(){prev&&prev();document.querySelectorAll('iframe[data-clip]').forEach(function(f){var p=new YT.Player(f,{events:{onReady:function(e){e.target.mute();e.target.seekTo(S,true);e.target.playVideo();setInterval(function(){try{if(e.target.getCurrentTime()>=E)e.target.seekTo(S,true)}catch(x){}},500)},onStateChange:function(e){if(e.data===0){e.target.seekTo(S,true);e.target.playVideo()}}}})})}})();</script>
 </body>
 </html>
