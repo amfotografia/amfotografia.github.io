@@ -41,7 +41,7 @@ a{color:inherit}
 section{padding:70px 0}
 .sec-h{font-size:clamp(28px,4vw,40px);text-transform:uppercase;margin-bottom:10px}
 .lead{color:var(--soft);max-width:640px;margin:0 0 30px}
-.inc{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
+.inc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
 .inc div{background:var(--card);padding:22px 18px;border-top:2px solid var(--gold)}
 .inc h3{font-size:20px;margin-bottom:6px}
 .inc p{margin:0;color:var(--soft);font-size:15px}
@@ -76,7 +76,7 @@ footer a{color:var(--soft)}
 .lb img{max-width:94vw;max-height:86vh;object-fit:contain}
 .lb button{position:absolute;background:rgba(22,22,22,.8);border:1px solid var(--gold);color:var(--gold);width:52px;height:52px;border-radius:50%;font-size:28px;cursor:pointer}
 .lb .x{top:16px;right:16px;font-size:22px}.lb .p{left:12px;top:50%;transform:translateY(-50%)}.lb .n{right:12px;top:50%;transform:translateY(-50%)}
-@media(max-width:900px){.inc,.gal,.deps{grid-template-columns:repeat(2,minmax(0,1fr))}.inc div:last-child{grid-column:span 2}}
+@media(max-width:900px){.inc,.gal,.deps{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.how{gap:8px}.how div{padding:14px 10px}.how div::before{font-size:30px}.how p{font-size:13px;line-height:1.4}body{font-size:16px}section{padding:52px 0}.hero{min-height:88vh;padding-bottom:40px}.wa{width:100%}.inc div{padding:16px 14px}.inc h3{font-size:17px}.inc p{font-size:13.5px}.chips button{padding:9px 12px;font-size:12.5px}}
 </style>
 </head>
@@ -90,11 +90,12 @@ footer a{color:var(--soft)}
     <h1>O seu “sim” no cartório, registrado com amor</h1>
     <div class="price"><small>Pacote completo por apenas</small><b><span style="font-size:.5em;vertical-align:.55em;margin-right:4px">R$</span>249<span style="font-size:.5em">,00</span></b><em>fotos ilimitadas · todas editadas</em></div>
     <p>Mais de 15 anos fotografando casamentos. Você vive o momento, eu cuido de cada detalhe: a cerimônia, as alianças, a família e um ensaio do casal.</p>
-    <a class="wa js-wa" href="https://wa.me/5562981528351?text=Ol%C3%A1!%20Vi%20a%20p%C3%A1gina%20de%20casamento%20civil%20(R%24%20249)%20e%20quero%20consultar%20minha%20data." target="_blank" rel="noopener">
+    <a class="wa js-wa" href="https://wa.me/5562981528351?text=Ol%C3%A1!%20Vi%20a%20p%C3%A1gina%20de%20casamento%20civil%20(R%24%20249)%20e%20quero%20consultar%20minha%20data.%0A%0AData%20do%20casamento%3A%20%0AHor%C3%A1rio%3A%20%0ALocal%3A%20" target="_blank" rel="noopener">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>
       Consultar minha data
     </a>
-    <div class="trust"><span>Fotos ilimitadas</span><span>Todas editadas</span><span>★ 4,9 no Google</span></div>
+    <div class="hint" style="margin-top:12px;color:var(--soft);font-size:14px">A mensagem já vem pronta: é só preencher a data, o horário e o local.</div>
+    <div class="trust"><span>Fotos ilimitadas</span><span>Todas editadas</span><span>Entrega em 3 a 5 dias úteis</span><span>★ 4,9 no Google</span></div>
   </div>
 </section>
 
@@ -116,6 +117,7 @@ footer a{color:var(--soft)}
       <div><h3>Fotos com a família</h3><p>O momento com pais, padrinhos e convidados.</p></div>
       <div><h3>Fotos ilimitadas</h3><p>Sem limite de cliques durante a cobertura.</p></div>
       <div><h3>Todas editadas</h3><p>Cada foto tratada, pronta para guardar e postar.</p></div>
+      <div><h3>Entrega rápida</h3><p>Suas fotos prontas em 3 a 5 dias úteis.</p></div>
     </div>
   </div>
 </section>
@@ -135,7 +137,7 @@ footer a{color:var(--soft)}
     <div>
       <h2 class="sec-h">Quem vai registrar o seu “sim”</h2>
       <p class="lead" style="margin-bottom:18px">Fotógrafo há mais de 15 anos e especialista em casamento civil. Conheço os cartórios de Goiânia e região e sei como deixar vocês à vontade para as fotos saírem naturais.</p>
-      <a class="wa js-wa" href="https://wa.me/5562981528351?text=Ol%C3%A1%20Akis!%20Vi%20a%20p%C3%A1gina%20de%20casamento%20civil%20(R%24%20249)%20e%20quero%20consultar%20minha%20data." target="_blank" rel="noopener">Falar com o Akis</a>
+      <a class="wa js-wa" href="https://wa.me/5562981528351?text=Ol%C3%A1%20Akis!%20Vi%20a%20p%C3%A1gina%20de%20casamento%20civil%20(R%24%20249)%20e%20quero%20consultar%20minha%20data.%0A%0AData%20do%20casamento%3A%20%0AHor%C3%A1rio%3A%20%0ALocal%3A%20" target="_blank" rel="noopener">Falar com o Akis</a>
     </div>
   </div>
 </section>
@@ -146,7 +148,7 @@ footer a{color:var(--soft)}
     <div class="how">
       <div><p>Chame no WhatsApp e me diga a data e o cartório.</p></div>
       <div><p>Eu confirmo a disponibilidade e reservo o seu horário.</p></div>
-      <div><p>No dia, é só chegar e viver o momento. As fotos chegam todas editadas.</p></div>
+      <div><p>No dia, é só chegar e viver o momento. As fotos chegam todas editadas em 3 a 5 dias úteis.</p></div>
     </div>
   </div>
 </section>
@@ -155,13 +157,13 @@ footer a{color:var(--soft)}
   <div class="wrap">
     <h2 class="sec-h">As datas costumam lotar</h2>
     <p class="lead">Garanta o fotógrafo do seu casamento civil por R$ 249.</p>
-    <a class="wa js-wa" href="https://wa.me/5562981528351?text=Ol%C3%A1!%20Vi%20a%20p%C3%A1gina%20de%20casamento%20civil%20(R%24%20249)%20e%20quero%20consultar%20minha%20data." target="_blank" rel="noopener">Consultar minha data no WhatsApp</a>
+    <a class="wa js-wa" href="https://wa.me/5562981528351?text=Ol%C3%A1!%20Vi%20a%20p%C3%A1gina%20de%20casamento%20civil%20(R%24%20249)%20e%20quero%20consultar%20minha%20data.%0A%0AData%20do%20casamento%3A%20%0AHor%C3%A1rio%3A%20%0ALocal%3A%20" target="_blank" rel="noopener">Consultar minha data no WhatsApp</a>
   </div>
 </section>
 
 <footer>© AM Fotografia · Goiânia e região · <a href="../">Ver o site completo</a></footer>
 
-<a class="float js-wa" href="https://wa.me/5562981528351?text=Ol%C3%A1!%20Vi%20a%20p%C3%A1gina%20de%20casamento%20civil%20(R%24%20249)%20e%20quero%20consultar%20minha%20data." target="_blank" rel="noopener" aria-label="Chamar no WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg></a>
+<a class="float js-wa" href="https://wa.me/5562981528351?text=Ol%C3%A1!%20Vi%20a%20p%C3%A1gina%20de%20casamento%20civil%20(R%24%20249)%20e%20quero%20consultar%20minha%20data.%0A%0AData%20do%20casamento%3A%20%0AHor%C3%A1rio%3A%20%0ALocal%3A%20" target="_blank" rel="noopener" aria-label="Chamar no WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg></a>
 
 <div class="lb" id="lb"><button class="x" id="lbx" aria-label="Fechar">✕</button><button class="p" id="lbp" aria-label="Anterior">‹</button><img id="lbi" alt=""><button class="n" id="lbn" aria-label="Próxima">›</button></div>
 
